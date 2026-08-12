@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Fusion Eletrônicos | Catálogo</title>
+<meta content="Catálogo Fusion Eletrônicos. Veja os produtos disponíveis e fale direto pelo WhatsApp." name="description"/>
+<!-- Fontes -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- ESTILOS DO SITE: estão incorporados neste arquivo -->
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<!-- ===================== HEADER / MENU ===================== -->
+<header>
+<div class="container nav">
+<a class="brand" href="#inicio">
+<img alt="Logo Fusion Eletrônicos" class="brand-icon" src="images/produto-01.webp"/>
+<span class="brand-word">fusion <b>eletrônicos</b></span>
+</a>
+<nav class="nav-links" id="navLinks">
+<a href="#catalogo">Catálogo</a>
+<a href="#assistencia">Assistência</a>
+<a href="#depoimentos">Feedbacks</a>
+<a href="#como-comprar">Como comprar</a>
+<a href="#contato">Contato</a>
+</nav>
+<div class="nav-actions">
+<!-- Este botão recebe o link de WhatsApp automaticamente via script.js (classe js-general-wa) -->
+<a class="nav-btn js-general-wa" href="#">Chamar no WhatsApp</a>
+<!-- Botão de menu (aparece só no celular/tablet) -->
+<button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- ===================== HERO / BANNER PRINCIPAL ===================== -->
+<section class="hero" id="inicio">
+<div class="container hero-grid">
+<div>
+<span class="kicker">FUSION ELETRÔNICOS</span>
+<h1>Seu próximo <span>upgrade</span> começa aqui.</h1>
+<p class="hero-copy">Tecnologia e acessórios para o seu dia a dia. Encontre o seu e fale com a gente pelo WhatsApp.</p>
+<div class="hero-actions">
+<a class="btn-main js-general-wa" href="#">Comprar pelo WhatsApp</a>
+<a class="btn-ghost" href="#catalogo">Ver catálogo</a>
+</div>
+</div>
+<div class="hero-collage">
+<div class="shot shot-a"><img alt="iPhone disponível na Fusion Eletrônicos" src="images/produto-02.jpg"/></div>
+<div class="shot shot-main"><img alt="Smartwatches" src="images/produto-03.webp"/></div>
+<div class="shot shot-b"><img alt="Fone Bluetooth disponível na Fusion Eletrônicos" src="images/produto-04.jpg"/></div>
+<div class="floating-tag">⚡ tecnologia do seu jeito</div>
+</div>
+</div>
+</section>
+<!-- ===================== FAIXA ANIMADA ===================== -->
+<div class="marquee">
+<div class="marquee-track">
+<span>Smartwatches</span><i>✦</i>
+<span>Fones</span><i>✦</i>
+<span>Carregadores</span><i>✦</i>
+<span>Acessórios</span><i>✦</i>
+<span>Atendimento pelo WhatsApp</span><i>✦</i>
+<span>Smartwatches</span><i>✦</i>
+<span>Fones</span><i>✦</i>
+<span>Carregadores</span><i>✦</i>
+<span>Acessórios</span><i>✦</i>
+<span>Atendimento pelo WhatsApp</span><i>✦</i>
+</div>
+</div>
+<!-- ===================== CATÁLOGO DE PRODUTOS ===================== -->
+<section id="catalogo">
+<div class="container">
+<div class="section-top">
+<div>
+<span class="kicker">Produtos</span>
+<h2 style="margin-top:18px">Escolha o seu produto.</h2>
+</div>
+</div>
+<!--
+          FILTROS: o atributo data-filter de cada botão precisa ser
+          IGUAL ao atributo data-cat do card do produto (veja abaixo).
+          "Todos" é o filtro padrão e sempre mostra o catálogo inteiro.
+          Se você adicionar uma categoria nova, crie um novo botão aqui
+          com o mesmo texto usado em data-cat nos cards.
+        -->
+<div class="filters">
+<button class="filter active" data-filter="Todos">Todos</button>
+<button class="filter" data-filter="Smartwatch">Smartwatch</button>
+<button class="filter" data-filter="Fones">Fones</button>
+<button class="filter" data-filter="Carregador">Carregador</button>
+<button class="filter" data-filter="Apple">Apple</button>
+<button class="filter" data-filter="Microfone">Microfone</button>
+<button class="filter" data-filter="Películas">Películas</button>
+<button class="filter" data-filter="Acessórios">Acessórios</button>
+</div>
+<div class="catalog" id="catalog">
+<div class="cat-section" data-cat-section="Smartwatch">
+<h3 class="cat-section-title">Smartwatch</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Smartwatch">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Smartwatch Bella Mini 38 mm — modelos" class="gallery-image active" loading="lazy" src="images/produto-05.webp"/><img alt="Smartwatch Bella Mini 38 mm — branco e dourado" class="gallery-image" loading="lazy" src="images/smartwatch-bella-mini-branco-dourado.jpg"/><img alt="Smartwatch Bella Mini 38 mm — prata" class="gallery-image" loading="lazy" src="images/smartwatch-bella-mini-prata.jpg"/><img alt="Smartwatch Bella Mini 38 mm — preto" class="gallery-image" loading="lazy" src="images/smartwatch-bella-mini-preto.jpg"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button><button aria-label="Ver foto 4" class="gallery-dot" data-index="3" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Smartwatch</span><h3>Smartwatch Bella Mini 38 mm</h3><p>Modelos com pulseiras e acabamentos variados.</p>
+<button class="product-cta" data-product="Smartwatch Bella Mini 38 mm">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Smartwatch">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Smartwatch 10 Mini 42 mm — modelos" class="gallery-image active" loading="lazy" src="images/produto-06.webp"/><img alt="Smartwatch 10 Mini 42 mm — prata" class="gallery-image" loading="lazy" src="images/smartwatch-10-mini-prata.jpg"/><img alt="Smartwatch 10 Mini 42 mm — dourado" class="gallery-image" loading="lazy" src="images/smartwatch-10-mini-dourado.jpg"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Smartwatch</span><h3>Smartwatch 10 Mini 42 mm</h3><p>Visual moderno com opções de cores e pulseiras.</p>
+<button class="product-cta" data-product="Smartwatch 10 Mini 42 mm">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Smartwatch">
+<div class="product-photo"><img alt="Smartwatch Ultra 49 mm" loading="lazy" src="images/produto-03.webp"/></div>
+<div class="product-body"><span class="product-cat">Smartwatch</span><h3>Smartwatch Ultra 49 mm</h3><p>Design robusto para quem gosta de presença no pulso.</p>
+<button class="product-cta" data-product="Smartwatch Ultra 49 mm">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Fones">
+<h3 class="cat-section-title">Fones</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Fones">
+<div class="product-photo"><img alt="Fone com borrachinha" loading="lazy" src="images/produto-08.jpg"/></div>
+<div class="product-body"><span class="product-cat">Fones</span><h3>Fone com borrachinha</h3><p>Fone sem fio com estojo de carregamento.</p>
+<button class="product-cta" data-product="Fone com borrachinha">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Fones">
+<div class="product-photo"><img alt="Fone sem borrachinha" loading="lazy" src="images/produto-09.webp"/></div>
+<div class="product-body"><span class="product-cat">Fones</span><h3>Fone sem borrachinha</h3><p>Modelo compacto com estojo de carregamento.</p>
+<button class="product-cta" data-product="Fone sem borrachinha">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Carregador">
+<h3 class="cat-section-title">Carregador</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Carregador">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Carregador USB-C — foto 1" class="gallery-image active" loading="lazy" src="images/produto-10.jpg"/><img alt="Carregador USB-C — foto 2" class="gallery-image" loading="lazy" src="images/produto-11.jpg"/><img alt="Carregador USB-C — foto 3" class="gallery-image" loading="lazy" src="images/produto-12.jpg"/><img alt="Carregador USB-C — foto 4" class="gallery-image" loading="lazy" src="images/produto-13.jpg"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button><button aria-label="Ver foto 4" class="gallery-dot" data-index="3" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Carregador</span><h3>Carregador USB-C</h3><p>Kit carregador com conexão USB-C.</p>
+<button class="product-cta" data-product="Carregador USB-C">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Carregador">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Carregador Lightning — foto 1" class="gallery-image active" loading="lazy" src="images/produto-14.jpg"/><img alt="Carregador Lightning — foto 2" class="gallery-image" loading="lazy" src="images/produto-15.jpg"/><img alt="Carregador Lightning — foto 3" class="gallery-image" loading="lazy" src="images/produto-16.jpg"/><img alt="Carregador Lightning — foto 4" class="gallery-image" loading="lazy" src="images/produto-17.jpg"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button><button aria-label="Ver foto 4" class="gallery-dot" data-index="3" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Carregador</span><h3>Carregador Lightning</h3><p>Kit carregador com cabo para Lightning.</p>
+<button class="product-cta" data-product="Carregador Lightning">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Carregador">
+<div class="product-photo product-focus-cable"><img alt="Cabo USB-C de 1 metro" loading="lazy" src="images/cabo-usb-c-1m.jpg"/></div>
+<div class="product-body"><span class="product-cat">Carregador</span><h3>Cabo USB-C de 1 metro</h3><p>Cabo reforçado com suporte a carregamento rápido de até 60W.</p>
+<button class="product-cta" data-product="Cabo USB-C de 1 metro">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Carregador">
+<div class="product-photo product-focus-cable"><img alt="Cabo USB-C para Lightning de 2 metros" loading="lazy" src="images/cabo-usb-c-lightning-2m.jpg"/></div>
+<div class="product-body"><span class="product-cat">Carregador</span><h3>Cabo USB-C para Lightning de 2 metros</h3><p>Cabo reforçado para dispositivos com entrada Lightning.</p>
+<button class="product-cta" data-product="Cabo USB-C para Lightning de 2 metros">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Carregador">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Cabo α'GOLD Turbo USB-C para Lightning 1m — caixa" class="gallery-image active" loading="lazy" src="images/cabo-lightning-agold-turbo-1m-caixa.jpg"/><img alt="Cabo α'GOLD Turbo USB-C para Lightning 1m — cabo" class="gallery-image" loading="lazy" src="images/cabo-lightning-agold-turbo-1m-solto.jpg"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Carregador</span><h3>Cabo α'GOLD Turbo USB-C — Lightning 1m</h3><p>Cabo turbo de carga, USB-C para Lightning, 1 metro, 25W.</p>
+<button class="product-cta" data-product="Cabo α'GOLD Turbo USB-C para Lightning 1m (25W)">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Apple">
+<h3 class="cat-section-title">Apple</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Apple">
+<div class="product-photo"><img alt="Carregador Apple USB-C 20W Power Adapter original" loading="lazy" src="images/apple-carregador-usb-c-20w.jpg"/></div>
+<div class="product-body"><span class="product-cat">Apple</span><h3>Carregador Apple USB-C 20W</h3><p>Fonte original Apple, USB-C Power Adapter de 20W com carregamento rápido.</p>
+<button class="product-cta" data-product="Carregador Apple USB-C 20W (original)">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Apple">
+<div class="product-photo"><img alt="Cabo Apple USB-C to Lightning Cable 1 metro original" loading="lazy" src="images/apple-cabo-usb-c-lightning-1m.jpg"/></div>
+<div class="product-body"><span class="product-cat">Apple</span><h3>Cabo Apple USB-C — Lightning 1m</h3><p>Cabo original Apple, USB-C to Lightning, 1 metro, com suporte a carregamento rápido.</p>
+<button class="product-cta" data-product="Cabo Apple USB-C para Lightning 1 metro (original)">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Microfone">
+<h3 class="cat-section-title">Microfone</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Microfone">
+<div class="product-photo product-gallery product-focus-microphone" data-gallery="1"><div class="gallery-track"><img alt="Microfone de lapela α’GOLD — foto 1" class="gallery-image active" loading="lazy" src="images/produto-21.webp"/><img alt="Microfone de lapela α’GOLD — foto 2" class="gallery-image" loading="lazy" src="images/produto-22.webp"/><img alt="Microfone de lapela α’GOLD — foto 3" class="gallery-image" loading="lazy" src="images/produto-23.webp"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Microfone</span><h3>Microfone de lapela α’GOLD</h3><p>Kit de microfone sem fio compacto para gravações, vídeos e conteúdos.</p>
+<button class="product-cta" data-product="Microfone de lapela α’GOLD">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Películas">
+<h3 class="cat-section-title">Películas</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Películas">
+<div class="product-photo product-gallery" data-gallery="1"><div class="gallery-track"><img alt="Película 3D para iPhone 11 e XR" loading="lazy" src="images/pelicula-iphone-11-xr.jpg" class="gallery-image active" data-name="Película 3D — iPhone 11 / XR" data-product="Película 3D para iPhone 11 e XR"/><img alt="Película 3D para iPhone 15 e 15 Pro" loading="lazy" src="images/pelicula-iphone-15-15pro.jpg" class="gallery-image" data-name="Película 3D — iPhone 15 / 15 Pro" data-product="Película 3D para iPhone 15 e 15 Pro"/><img alt="Película 3D para iPhone 13, 13 Pro, 14, 16e e 17e" loading="lazy" src="images/pelicula-iphone-13-14-16e-17e.jpg" class="gallery-image" data-name="Película 3D — iPhone 13 / 13 Pro / 14 / 16e / 17e" data-product="Película 3D para iPhone 13, 13 Pro, 14, 16e e 17e"/><img alt="Película 3D para iPhone 14 Pro Max" loading="lazy" src="images/pelicula-iphone-14-pro-max.jpg" class="gallery-image" data-name="Película 3D — iPhone 14 Pro Max" data-product="Película 3D para iPhone 14 Pro Max"/></div><button aria-label="Foto anterior" class="gallery-arrow gallery-prev" type="button"><img src="images/arrow-left.svg" alt="" aria-hidden="true"></button><button aria-label="Próxima foto" class="gallery-arrow gallery-next" type="button"><img src="images/arrow-right.svg" alt="" aria-hidden="true"></button><div aria-label="Fotos do produto" class="gallery-dots"><button aria-label="Ver foto 1" class="gallery-dot active" data-index="0" type="button"></button><button aria-label="Ver foto 2" class="gallery-dot" data-index="1" type="button"></button><button aria-label="Ver foto 3" class="gallery-dot" data-index="2" type="button"></button><button aria-label="Ver foto 4" class="gallery-dot" data-index="3" type="button"></button></div></div>
+<div class="product-body"><span class="product-cat">Películas</span><h3 class="gallery-title">Película 3D — iPhone 11 / XR</h3><p>Película 3D de alta proteção. Veja o modelo compatível conforme a foto.</p>
+<button class="product-cta" data-product="Película 3D para iPhone 11 e XR">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+<div class="cat-section" data-cat-section="Acessórios">
+<h3 class="cat-section-title">Acessórios</h3>
+<div class="cat-row-wrap">
+<div class="cat-row">
+<article class="product-card" data-cat="Acessórios">
+<div class="product-photo"><img alt="Caneta touch" loading="lazy" src="images/produto-07.webp"/></div>
+<div class="product-body"><span class="product-cat">Acessórios</span><h3>Caneta touch</h3><p>Caneta touch prática para dispositivos compatíveis.</p>
+<button class="product-cta" data-product="Caneta touch">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Acessórios">
+<div class="product-photo product-focus-powerbank"><img alt="Power Bank 10000mAh" loading="lazy" src="images/produto-24.webp"/></div>
+<div class="product-body"><span class="product-cat">Acessórios</span><h3>Power Bank 10000mAh</h3><p>Power bank portátil de 10000mAh com carregamento por indução.</p>
+<button class="product-cta" data-product="Power Bank 10000mAh">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+<article class="product-card" data-cat="Acessórios">
+<div class="product-photo"><img alt="Caixa de som α'GOLD SM-33" loading="lazy" src="images/caixa-de-som-agold-sm33.jpg"/></div>
+<div class="product-body"><span class="product-cat">Acessórios</span><h3>Caixa de Som α'GOLD SM-33</h3><p>Caixa de som Bluetooth portátil, à prova d'água, potência de 15W.</p>
+<button class="product-cta" data-product="Caixa de Som α'GOLD SM-33">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button></div>
+</article>
+</div>
+<button aria-label="Ver produtos anteriores" class="cat-arrow cat-prev is-hidden" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Ver mais produtos" class="cat-arrow cat-next" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================== ASSISTÊNCIA TÉCNICA ===================== -->
+<section class="assistance-section" id="assistencia">
+<div class="container">
+<div class="assistance-card">
+<div class="assistance-copy">
+<span class="kicker">Assistência técnica</span>
+<h2>Seu aparelho<br/>precisa de assistência?</h2>
+<p>Conte com a Fusion para cuidar do seu dispositivo.</p>
+<div class="assistance-list">
+<div class="assistance-item"><span class="assistance-check">✓</span><span>Diagnóstico</span></div>
+<div class="assistance-item"><span class="assistance-check">✓</span><span>Manutenção e reparos</span></div>
+<div class="assistance-item"><span class="assistance-check">✓</span><span>Troca de componentes</span></div>
+<div class="assistance-item"><span class="assistance-check">✓</span><span>Suporte técnico</span></div>
+</div>
+<a class="assistance-btn" href="https://wa.me/5538998424207?text=Ol%C3%A1%21%20Preciso%20de%20assist%C3%AAncia%20t%C3%A9cnica%20para%20meu%20aparelho." rel="noopener" target="_blank">Solicitar atendimento</a>
+</div>
+<div class="assistance-photo">
+<img alt="Celular em manutenção na assistência técnica da Fusion Eletrônicos" src="images/produto-25.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================== FEEDBACKS REAIS DE CLIENTES ===================== -->
+<!--
+      COMO ADICIONAR UM NOVO FEEDBACK:
+      As imagens atuais já estão incorporadas neste HTML.
+      Para trocar uma imagem manualmente no VS Code, substitua o valor de src por um arquivo seu
+      (ex.: src="minha-foto.jpg") ou por outra imagem em base64.
+      Para avaliações do Google, mantenha as estrelas conforme a avaliação real.
+    -->
+<section class="testimonials-section" id="depoimentos">
+<div class="container">
+<div class="section-top">
+<div>
+<span class="kicker">Feedbacks</span>
+<h2 style="margin-top:18px">Quem compra, recomenda.</h2>
+<p class="feedbacks-intro">Avaliações reais de clientes da Fusion Eletrônicos.</p>
+</div>
+</div>
+<div class="feedbacks-grid">
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Kelly</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Avaliação de Kelly no Google" class="feedback-print" loading="lazy" src="images/produto-26.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Eloa Cordeiro Santos</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Avaliação de Eloa Cordeiro Santos no Google" class="feedback-print" loading="lazy" src="images/produto-27.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Yasmim Azevedo</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Avaliação de Yasmim Azevedo no Google" class="feedback-print" loading="lazy" src="images/produto-28.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Joao Pedro Antônio dos Santos</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Avaliação de Joao Pedro Antônio dos Santos no Google" class="feedback-print" loading="lazy" src="images/produto-29.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Elisa</span><div aria-label="Feedback positivo via WhatsApp" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Feedback de Elisa pelo WhatsApp" class="feedback-print" loading="lazy" src="images/produto-30.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Cliente Fusion</span><div aria-label="Feedback positivo via WhatsApp" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Feedback de cliente sobre smartwatch pelo WhatsApp" class="feedback-print" loading="lazy" src="images/produto-31.jpg"/>
+</article>
+<article class="feedback-card">
+<div class="feedback-head">
+<div><span class="feedback-name">Cliente Fusion</span><div aria-label="Feedback positivo via WhatsApp" class="feedback-stars">★★★★★</div></div>
+</div>
+<img alt="Feedback de cliente sobre os produtos da Fusion pelo WhatsApp" class="feedback-print" loading="lazy" src="images/produto-32.jpg"/>
+</article>
+<article class="feedback-card"><div class="feedback-head"><div><span class="feedback-name">Eryh</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div></div><img alt="Feedback de Eryh sobre um fone da Fusion Eletrônicos" class="feedback-print" loading="lazy" src="images/produto-33.jpg"/></article><article class="feedback-card"><div class="feedback-head"><div><span class="feedback-name">Cliente da Fusion</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div></div><img alt="Feedback de cliente sobre a qualidade dos produtos da Fusion Eletrônicos" class="feedback-print" loading="lazy" src="images/produto-34.jpg"/></article><article class="feedback-card"><div class="feedback-head"><div><span class="feedback-name">Cliente da Fusion</span><div aria-label="5 de 5 estrelas" class="feedback-stars">★★★★★</div></div></div><img alt="Feedback de cliente sobre celular e fone comprados na Fusion Eletrônicos" class="feedback-print" loading="lazy" src="images/produto-35.jpg"/></article></div>
+</div>
+</section>
+<!-- ===================== COMO COMPRAR ===================== -->
+<section id="como-comprar">
+<div class="container">
+<div class="info-wrap">
+<div>
+<span class="kicker">Simples de comprar</span>
+<h2 style="margin-top:18px">Do catálogo direto para a conversa.</h2>
+<p>A página foi feita para funcionar como uma vitrine. Você vê os produtos e chama a Fusion para receber as informações atualizadas antes de fechar o pedido.</p>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-num">1</div>
+<div><strong>Escolha um produto</strong><small>Navegue pelo catálogo e encontre o que você procura.</small></div>
+</div>
+<div class="step">
+<div class="step-num">2</div>
+<div><strong>Toque em “Consultar”</strong><small>O WhatsApp abre com o produto já identificado na mensagem.</small></div>
+</div>
+<div class="step">
+<div class="step-num">3</div>
+<div><strong>Finalize pelo atendimento</strong><small>Confirme disponibilidade, valor, pagamento e entrega.</small></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================== SEÇÃO FINAL / CONTATO ===================== -->
+<section class="final" id="contato">
+<div class="container">
+<img alt="Fusion Eletrônicos" class="logo-big" src="images/produto-01.webp"/>
+<h2>Seu próximo eletrônico<br/>pode estar aqui.</h2>
+<p>Quer saber o valor ou se ainda está disponível? Chame no WhatsApp e envie o produto que você gostou.</p>
+<a class="wa-btn js-general-wa" href="#">WhatsApp da Fusion <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></a>
+</div>
+</section>
+</main>
+<!-- ===================== RODAPÉ ===================== -->
+<footer>
+<div class="container footer">
+<span>© <span id="anoAtual">2026</span> Fusion Eletrônicos</span>
+<span>Catálogo digital • Atendimento pelo WhatsApp</span>
+</div>
+</footer>
+<!-- Botão flutuante de WhatsApp (aparece fixo no canto da tela) -->
+<a aria-label="Abrir WhatsApp" class="wa-float js-general-wa" href="#">
+<span aria-hidden="true" class="wa-pulse wa-pulse-1"></span>
+<span aria-hidden="true" class="wa-pulse wa-pulse-2"></span>
+<svg aria-hidden="true" class="wa-icon" focusable="false" viewbox="0 0 24 24">
+<path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.45 1.36 4.94L2 22l5.29-1.4a9.9 9.9 0 004.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.79 14.16c-.24.68-1.4 1.3-1.93 1.34-.51.05-1.03.24-3.46-.72-2.92-1.16-4.79-4.1-4.94-4.29-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.61 2.01 1.11 1 2.04 1.31 2.33 1.46.29.15.46.13.63-.08.17-.21.71-.83.9-1.11.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path>
+</svg>
+</a>
+<!-- JAVASCRIPT DO SITE: está incorporado neste arquivo -->
+
+<!-- ===================== MODAL DE PRODUTO ===================== -->
+<div aria-hidden="true" class="product-modal" id="productModal">
+<div class="product-modal-backdrop" data-modal-close=""></div>
+<div aria-labelledby="modalTitle" aria-modal="true" class="product-modal-panel" role="dialog">
+<button aria-label="Fechar" class="product-modal-close" data-modal-close="" type="button">✕</button>
+<div class="product-modal-photo">
+<div class="product-modal-gallery" data-gallery="1">
+<div class="gallery-track"><img alt="" class="gallery-image active" id="modalImage"/></div>
+<button aria-label="Foto anterior" class="gallery-arrow gallery-prev" id="modalPrev" type="button"><img alt="" aria-hidden="true" src="images/arrow-left.svg"/></button>
+<button aria-label="Próxima foto" class="gallery-arrow gallery-next" id="modalNext" type="button"><img alt="" aria-hidden="true" src="images/arrow-right.svg"/></button>
+<div aria-label="Fotos do produto" class="gallery-dots" id="modalDots"></div>
+</div>
+</div>
+<div class="product-modal-body">
+<span class="product-cat" id="modalCat"></span>
+<h3 id="modalTitle"></h3>
+<p id="modalDesc"></p>
+<p class="product-modal-price">Consulte o valor no WhatsApp</p>
+<button class="product-cta" id="modalCta" type="button">Consultar no WhatsApp <img alt="" aria-hidden="true" class="arrow-icon" src="images/arrow-diagonal.svg"/></button>
+</div>
+</div>
+</div>
+<script defer="" src="js/script.js"></script></body>
+</html>
