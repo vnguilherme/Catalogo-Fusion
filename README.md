@@ -8,7 +8,7 @@
 </div>
 
 
-<a href="https://vnguilherme.github.io/Catalogo-Fusion-Eletronicos/" target="blank"/>Link do Projeto</a>
+<a href="https://vnguilherme.github.io/Catalogo-Fusion/" target="blank"/>Link do Projeto</a>
 
 # 📑 Descrição
 
